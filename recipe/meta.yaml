@@ -3,7 +3,7 @@
 
 package:
   name: r-spacetime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 215ec4276e10c067e51221760e0d98d5e785bc39172e00ebdb0b269cefa581ae
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
